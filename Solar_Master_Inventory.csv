@@ -1,0 +1,111 @@
+brand,model,watt_min,watt_max,weight_lbs,len_in,wid_in,thick_in,len_mm,wid_mm,thick_mm,cell_type,voc_min,voc_max,isc_min,isc_max,cable_length,frame
+ATI,ATI-110,110,110,25.96,15.71,25.9,None,None,None,None,Multicrystalline,21.45,21.45,7.21,7.21,None,Anodized Aluminium
+Aptos Solar Technology,DNA-120-MF23,320,330,41.9,66.3,39.45,1.38,1684,1002,35,Monocrystalline,39.92,40.27,10.35,10.51,1200,Anodized Aluminum Alloy
+Boviet Solar,BVM6610P,265,285,40.8,64.57,39.06,1.57,1640,992,40,Polycrystalline,38.1,39.0,9.07,9.45,1000,Anodized Aluminum Alloy
+Canadian Solar,BiHiKu7 CS7N-MB-AG,640,670,83.6,93.9,51.3,1.38,2384,1303,35,Monocrystalline,44.6,45.8,18.31,18.55,460,Anodized Aluminium Alloy
+Canadian Solar,CS5A-M,180,205,33.7,62.8,31.5,1.57,1595,801,40,Monocrystalline,44.6,45.4,5.34,5.81,950,Anodized Aluminium Alloy
+Canadian Solar,CS6P-P-PLUS,270,290,42.5,64.5,38.7,1.38,1638,982,35,Polycrystalline,37.9,38.7,9.17,9.48,400,Anodized Aluminium Alloy
+Canadian Solar,CS6P-P,250,255,40.8,64.5,38.7,1.57,1638,982,40,Polycrystalline,37.2,37.4,8.87,9.0,1000,Anodized Aluminium Alloy
+Canadian Solar,CS6X-P-MaxPower,315,325,48.5,76.9,38.7,1.57,1954,982,40,Polycrystalline,45.1,45.5,9.18,9.34,1150,Anodized Aluminium Alloy
+Canadian Solar,CS6X-P-Quartech,310,320,48.5,76.93,38.7,1.57,1954,982,40,Polycrystalline,44.9,45.3,9.08,9.26,1150,Anodized Aluminium Alloy
+Canadian Solar,HiKu CS3N-MS,375,395,49.6,76.4,41.3,1.38,1940,1048,35,Monocrystalline,43.5,44.3,11.2,11.44,400,Anodized Aluminium Alloy
+CertainTeed,CT-Series 60Cell,285,295,41.2,64.57,39.29,1.38,1640,998,35,Monocrystalline,38.7,39.0,9.5,9.8,1000,Anodized Aluminum
+Conergy,PM 225P-245P,225,245,44.0,65.67,39.37,1.57,1668,1000,40,Polycrystalline,36.79,37.63,8.46,8.68,None,Anodized Aluminum
+DelSolar,D6P-A3E-WT,210,240,44.09,64.0,39.0,1.5,1626,990,38.1,Multicrystalline,36.6,37.73,7.93,8.6,None,None
+GCL,GCL-P6/72,310,330,48.94,77.0,39.05,1.38,1956,992,35,Multicrystalline,45.4,46.2,8.99,9.33,1200,Silver Anodized Aluminium Alloy
+Heliene,60M,265,285,43.9,65.0,39.0,1.6,1650,992,40,Monocrystalline,38.77,39.38,9.01,9.34,1100,Double Webbed 15-Micron Anodized Aluminum Alloy
+Heliene,72M-BLK,345,365,48.28,77.0,39.0,1.6,1956,992,40,Monocrystalline,47.26,48.5,9.57,9.75,1200,Double Webbed 15-Micron Anodized Aluminum Alloy (Black)
+Heliene,HSPE-144HC-M10-Bifacial,520,540,64.3,89.72,44.65,1.6,2279,1134,40,Monocrystalline,48.73,50.22,13.28,13.5,300,Double Webbed 15-Micron Anodized Aluminum Alloy
+Heliene,HSPE-72M-G1-Bifacial,390,405,51.81,78.2,39.5,1.6,1986,1001,40,Monocrystalline,48.94,49.9,10.24,10.41,300,Double Webbed 15-Micron Anodized Aluminum Alloy
+Hyundai,HiS-M-RG,250,265,41.2,64.57,39.29,1.38,1640,998,35,Multicrystalline,37.4,37.9,8.7,9.1,1000,Clear Anodized Aluminum Alloy 6063
+Hyundai,HiS-S-RG(BK),270,290,41.2,64.57,39.29,1.38,1640,998,35,Monocrystalline,38.2,38.8,9.2,9.7,1000,Clear Anodized Aluminum Alloy 6063 (Black)
+Hyundai,HiS-S-RG,275,300,41.2,64.57,39.29,1.38,1640,998,35,Monocrystalline,38.4,39.1,9.3,9.9,1000,Clear Anodized Aluminum Alloy 6063
+JA Solar,JAM60D00 PR,290,310,50.71,65.27,39.06,0.24,1658,992,6,Monocrystalline,39.42,40.63,9.51,9.8,None,None
+JA Solar,JAM60D09-BP,305,325,51.37,65.98,39.13,0.24,1676,994,6,Monocrystalline,40.01,41.05,9.87,10.16,None,None
+JA Solar,JAM60S01 PR,300,320,40.12,64.96,39.02,1.38,1650,991,35,Monocrystalline,39.85,40.8,9.75,10.05,None,None
+JA Solar,JAM60S10 MR,320,340,41.23,66.5,39.21,1.38,1689,996,35,Monocrystalline,40.6,41.55,10.16,10.46,400,None
+JA Solar,JAP60S10 SC,275,295,41.23,66.5,39.21,1.38,1689,996,35,Polycrystalline,37.95,38.65,9.29,9.65,400,None
+Jinko Solar,Eagle 60M JKM275-295M-60,275,295,41.9,65.0,39.05,1.37,1650,992,35,Monocrystalline,38.5,39.7,9.4,9.61,900,Anodized Aluminium Alloy
+Jinko Solar,Eagle 72HM G2 JKM395-415M-72HL-V,395,415,49.6,79.06,39.45,1.57,2008,1002,40,Monocrystalline,48.8,49.9,10.54,10.82,1400,Anodized Aluminium Alloy
+Jinko Solar,Eagle JKM265-285PP-60,265,285,39.68,65.0,39.05,1.18,1650,992,30,Polycrystalline,38.1,39.3,9.19,9.78,900,Anodized Aluminium Alloy
+Jinko Solar,Eagle JKM270-290PP-60,270,290,41.9,65.0,39.05,1.38,1650,992,35,Polycrystalline,38.4,39.6,9.27,9.85,900,Anodized Aluminium Alloy
+Jinko Solar,JKM520-540M-72HL4-BDVP,520,540,73.41,89.53,44.65,1.18,2274,1134,30,Monocrystalline,49.36,49.73,13.53,13.89,250,Anodized Aluminium Alloy
+Jinko Solar,TigerPro JKM565-585M-7RL4,565,585,68.6,94.92,44.65,1.38,2411,1134,35,Monocrystalline,53.2,53.65,13.53,13.85,290,Anodized Aluminium Alloy
+Jolywood,JW-HD144N,390,415,65.04,79.37,39.21,1.18,2016,996,30,Monocrystalline,49.2,50.7,10.02,10.29,300,Anodized Aluminium
+Kyocera,KD215GH-2PU,215,215,39.68,59.06,38.98,1.81,1500,990,46,Polycrystalline,33.2,33.2,8.78,8.78,950,Anodized Aluminum
+Kyocera,KU265-6MCA,265,265,41.89,65.43,38.98,1.81,1662,990,46,Multicrystalline,38.3,38.3,9.26,9.26,None,Anodized Aluminum (Black)
+LG,LG260S1K-A3,260,260,37.04,64.57,39.37,1.38,1640,1000,35,Monocrystalline,38.2,38.2,8.88,8.88,1000,Anodized aluminum
+LG,LG265S1C-G3,265,265,37.04,64.57,39.37,1.38,1640,1000,35,Monocrystalline,38.7,38.7,8.92,8.92,1000,Anodized aluminum
+LG,LG285N1C,285,285,37.04,64.57,39.37,1.38,1640,1000,35,Monocrystalline,39.0,39.0,9.68,9.68,1000,Anodized aluminum
+LG,LG295S1C-A5,295,295,39.68,66.38,40.0,1.57,1686,1016,40,Monocrystalline,38.6,38.6,10.02,10.02,1000,Anodized Aluminium
+LG,NeON 2 LG320-325N1K-V5,320,325,37.7,66.38,40.0,1.57,1686,1016,40,Monocrystalline,40.8,40.9,10.19,10.23,1000,Anodized Aluminium
+LG,NeON 2 LG335N1C-A5,335,335,39.68,66.38,40.0,1.57,1686,1016,40,Monocrystalline,41.0,41.0,10.49,10.49,1000,Anodized Aluminium
+LG,NeON 2 LG370-380N1C-A6,370,380,41.01,68.5,41.02,1.57,1740,1042,40,Monocrystalline,41.7,41.9,11.31,11.39,1100,Anodized Aluminium
+LG,NeON R LG350-370Q1K-V5,350,370,38.58,66.93,40.0,1.57,1700,1016,40,Monocrystalline,42.9,43.7,10.39,10.61,1000,Anodized Aluminium
+LG,NeON R LG365-380Q1C-V5,365,380,38.58,66.93,40.0,1.57,1700,1016,40,Monocrystalline,42.8,42.9,10.8,10.84,1000,Anodized Aluminium
+LONGi,HiMO4m LR4-60HPB,355,375,43.0,69.09,40.87,1.38,1755,1038,35,Monocrystalline,40.6,41.4,11.22,11.58,None,Anodized Aluminum Alloy
+LONGi,HiMO5m LR5-72HPH-G2,540,560,60.63,89.69,44.65,1.38,2278,1134,35,Monocrystalline,49.5,50.1,13.85,14.1,None,Anodized Aluminum Alloy
+LONGi,HiMO5m LR5-72HPH,540,560,60.63,89.69,44.65,1.38,2278,1134,35,Monocrystalline,49.5,50.1,13.85,14.1,None,Anodized Aluminum Alloy
+LONGi,LR4-60HIH-M-DG,360,380,43.0,69.09,40.87,1.18,1755,1038,30,Monocrystalline,40.5,41.3,11.35,11.69,None,Anodized Aluminum Alloy
+LONGi,LR6-60HPB,300,320,41.67,66.26,39.21,1.38,1683,996,35,Monocrystalline,39.8,40.9,9.7,10.02,300,Anodized Aluminum Alloy
+LONGi,LR6-60HPH,310,330,41.67,66.26,39.21,1.38,1683,996,35,Monocrystalline,40.3,41.4,9.86,10.19,300,Anodized Aluminum Alloy
+LONGi,LR6-60PB,295,315,40.81,64.96,39.02,1.57,1650,991,40,Monocrystalline,40.0,40.5,9.69,10.1,1000,Anodized Aluminum Alloy
+Mission Solar,MSExxxSX5T,340,350,44.8,68.82,41.5,1.57,1748,1054,40,Monocrystalline,40.82,41.18,10.86,10.97,1000,Anodized
+Panasonic,VBHN330SA17 / VBHN325SA17,325,330,40.81,62.6,41.5,1.6,1590,1053,40,Monocrystalline,69.6,69.7,6.03,6.07,1020,None
+Phono Solar,Draco BM6-16B-G,550,570,72.09,89.69,44.65,1.18,2278,1134,30,Monocrystalline,50.27,51.07,14.01,14.25,450,Anodized Aluminium Alloy
+Q CELLS,Q.PEAK-G4.1,300,310,40.78,65.7,39.4,1.26,1670,1000,32,Monocrystalline,39.76,40.33,9.77,9.91,1000,Black anodised aluminum
+Q CELLS,Q.PEAK BLK-G4.1,290,300,41.45,65.7,39.4,1.26,1670,1000,32,Monocrystalline,39.19,39.76,9.63,9.77,1000,Black anodized aluminum
+Q CELLS,Q.PEAK DUO-G5,315,330,41.2,66.3,39.4,1.26,1685,1000,32,Monocrystalline,39.87,40.66,10.04,10.2,1100,Black anodized aluminum
+Q CELLS,Q.PEAK DUO BLK-G10+ / AC,360,365,46.3,67.6,41.1,1.57,1717,1045,40,Monocrystalline,41.18,41.21,11.04,11.07,1150,Black anodized aluminum
+Q CELLS,Q.PEAK DUO BLK-G6+,330,345,43.9,68.5,40.6,1.26,1740,1030,32,Monocrystalline,40.15,40.92,10.41,10.58,1150,Black anodized aluminum
+Q CELLS,Q.PEAK DUO XL-G10.3 BFG,470,485,64.2,87.2,41.1,1.38,2216,1045,35,Monocrystalline,52.91,53.63,11.04,11.16,700,Anodized aluminum
+Q CELLS,Q.PEAK DUO XL-G10.c,475,495,58.4,87.2,41.1,1.38,2216,1045,35,Monocrystalline,53.58,53.71,11.24,11.34,700,Anodized aluminum
+Q CELLS,Q.PLUS BFR-G4.1,280,290,41.45,65.7,39.4,1.26,1670,1000,32,Monocrystalline,38.97,39.48,9.41,9.52,1000,Black anodized aluminum
+Q CELLS,Q.PRO-G4.1,255,265,41.45,65.7,39.4,1.26,1670,1000,32,Polycrystalline,37.54,38.01,9.07,9.23,1000,Anodised aluminium
+Q CELLS,Q.PRO BFR-G3,245,260,41.89,65.7,39.4,1.38,1670,1000,35,Polycrystalline,37.15,38.18,8.52,9.09,1210,Black anodized aluminum
+REC,Alpha Pure Black 400AA,385,405,45.0,71.7,40.0,1.2,1821,1016,30,Monocrystalline,48.5,48.9,9.99,10.14,1200,Anodized Aluminum (Black)
+REC,PE BLK,240,265,39.6,65.5,39.0,1.5,1664,991,38,Polycrystalline,36.8,38.1,8.75,9.08,900,Anodized Aluminum (Black)
+REC,Peak Energy 72,300,325,59.52,77.48,39.02,1.77,1968,991,45,Polycrystalline,44.9,46.4,8.76,9.05,1200,Anodized Aluminum
+REC,TwinPeak 2,275,300,40.8,65.94,39.25,1.5,1675,997,38,Polycrystalline,38.2,39.2,9.52,9.82,900,Anodized Aluminum
+REC,TwinPeak 2 Mono,300,330,40.8,65.94,39.25,1.5,1675,997,38,Monocrystalline,38.3,40.8,10.01,10.19,1000,Anodized Aluminum
+SOLID,Semi-Clear Framed B96,455,455,79.37,69.37,44.65,1.57,1762,1134,40,N-type TOPCon (Bifacial),34.82,34.82,15.97,15.97,1200,Black Anodized Aluminum
+Sanyo,HIP-180~205BA3,180,205,30.86,51.9,35.2,1.4,1319,894,35,Monocrystalline,66.4,68.8,3.65,3.84,630,Black Anodized Aluminum
+Schuco,MPE PS09,220,235,44.1,65.04,39.13,1.77,1652,994,45,Polycrystalline,36.92,37.56,8.46,8.56,1000,Aluminum (Silver)
+Sharp,ND-240QCJ,240,240,41.9,64.6,39.1,1.8,1640,994,46,Polycrystalline,37.5,37.5,8.75,8.75,1100,None
+Silfab,SIL-300-ML,300,300,41.0,66.93,39.37,1.5,1700,1000,38,Monocrystalline,39.85,39.85,9.71,9.71,1200,Anodized Aluminum (Black)
+Silfab,SIL-330-HL-A,330,330,41.0,66.93,39.37,1.5,1700,1000,38,Monocrystalline,40.1,40.1,10.4,10.4,1350,Anodized Aluminum (Black)
+Silfab,SIL-330-NL,330,330,41.0,66.93,39.37,1.5,1700,1000,38,Monocrystalline,40.5,40.5,10.42,10.42,1200,Anodized Aluminum (Black)
+Silfab,SIL-360-NX,360,360,44.0,72.13,39.4,1.5,1832,1000,38,Monocrystalline,45.4,45.4,10.2,10.2,1200,Anodized Aluminum (Black)
+Silfab,SIL-380-NT,380,380,51.81,78.43,39.13,1.5,1992,994,38,Monocrystalline,47.95,47.95,10.29,10.29,1200,Anodized Aluminum
+Silfab,SLA-M-285,285,285,41.89,64.96,38.98,1.5,1650,990,38,Monocrystalline,39.1,39.1,9.47,9.47,1200,Anodized Aluminum (Black)
+Silfab,SLA-M,260,290,41.89,64.96,38.98,1.5,1650,990,38,Monocrystalline,37.8,39.6,9.04,9.54,1300,Anodized Aluminum
+Silfab,SLA-P,245,265,41.89,64.96,38.98,1.5,1650,990,38,Polycrystalline,37.3,38.5,8.65,9.12,1300,Anodized Aluminum
+Silfab,SLG-M-360,360,360,50.71,77.56,38.98,1.5,1970,990,38,Monocrystalline,47.9,47.9,9.71,9.71,1200,Anodized Aluminum
+Silfab,SLG-M,310,340,50.71,77.56,38.98,1.5,1970,990,38,Monocrystalline,45.3,46.9,8.99,9.45,1300,Anodized Aluminum
+Silfab,SLG-P,295,315,50.71,77.56,38.98,1.5,1970,990,38,Polycrystalline,45.1,45.9,8.58,8.94,1300,Anodized Aluminum
+Solahart,250W Series,250,250,41.89,64.41,38.9,1.57,1636,988,40,Polycrystalline,37.7,37.7,8.79,8.79,None,Anodised Aluminium Alloy
+Solaria,PowerXT-365R-AC,355,365,48.0,63.8,43.9,1.57,1621,1116,40,Monocrystalline,47.4,48.0,9.53,9.58,815,Black Anodized Aluminum
+Solaria,PowerXT-365R-PD,365,365,46.0,63.8,43.9,1.57,1621,1116,40,Monocrystalline,48.0,48.0,9.58,9.58,1000,Black Anodised Aluminum
+SunPower,SPR-MAX3-370~400,370,400,41.89,66.54,41.18,1.57,1690,1046,40,Monocrystalline (Maxeon Gen III),74.7,75.6,6.52,6.58,1200,Black Anodized Aluminum
+SunPower,SPR-P6-395~415-BLK,395,415,46.3,71.18,42.76,1.18,1808,1086,30,Monocrystalline,35.8,36.7,14.35,14.39,700,Black Anodized Aluminum
+Suniva,Optimus OPT260~270,260,270,39.5,65.04,38.66,1.57,1652,982,40,Monocrystalline,38.1,38.5,9.08,9.15,1200,Silver Anodized Aluminum
+Sunora Solar,Elite Pro US10-B144,520,550,61.73,89.69,44.61,1.38,2278,1133,35,Monocrystalline,49.1,49.7,13.32,13.82,400,Silver Anodized Aluminium Alloy
+Suntech,STP190~200S-18/Ub,190,200,37.04,58.35,39.06,1.38,1482,992,35,Monocrystalline,33.2,33.6,7.84,8.1,800,None
+Suntech,STP245~255-20/Wd,245,255,40.1,64.57,39.06,1.38,1640,992,35,Multicrystalline,37.3,37.6,8.52,8.76,1000,Anodized Aluminum
+Suntech,STP260~280-24/Vd,260,280,59.5,77.01,39.06,1.97,1956,992,50,Multicrystalline,44.0,44.8,8.09,8.33,1000,Anodized Aluminum
+Tesla-SolarCity,SC320~330,320,330,42.99,62.6,41.46,1.57,1590,1053,40,HIT Monocrystalline,69.4,69.7,5.98,6.07,1200,Black Anodized Aluminum
+Trina,TSM-DD05A.05 (II),275,310,41.01,64.96,39.06,1.38,1650,992,35,Monocrystalline,38.4,40.2,9.24,9.94,1000,Black Anodized Aluminum
+Trina,TSM-DE06M.08 (II),325,340,39.68,66.54,39.21,1.38,1690,996,35,Monocrystalline,40.4,41.1,10.3,10.6,1200,Black Anodized Aluminum
+Trina,TSM-DE09.08 (VertexS),390,410,46.3,69.06,43.15,1.18,1754,1096,30,Monocrystalline,40.8,41.6,12.14,12.4,1100,Anodized Aluminum
+Trina,TSM-DEG19RC.20 (Vertex),550,575,73.63,93.86,44.65,1.18,2384,1134,30,Monocrystalline,44.8,46.0,15.76,15.97,350,Anodized Aluminum
+Trina,TSM-PC/PA05,235,250,43.0,64.96,39.06,1.57,1650,992,40,Multicrystalline,37.2,37.6,8.55,8.85,1000,Anodized Aluminum
+Trina,TSM-PD05.08,255,270,41.01,64.96,39.06,1.38,1650,992,35,Multicrystalline,38.1,38.4,8.88,9.18,1000,Black Anodized Aluminum
+Trina,TSM-PD05,270,285,41.01,64.96,39.06,1.38,1650,992,35,Multicrystalline,37.9,38.3,9.22,9.49,1000,Silver Anodized Aluminum
+Trina,TSM-PD14 (Tallmax),320,335,49.6,77.01,39.06,1.57,1956,992,40,Multicrystalline,45.8,46.3,9.1,9.39,1200,Silver Anodized Aluminum
+Trina,TSM-PEG5 (Duomax),260,280,51.8,65.43,39.21,0.24,1662,996,6,Multicrystalline,37.6,37.7,9.1,9.42,1200,None
+VSUN,VSUN360~380-72MH,360,380,48.5,77.01,38.98,1.57,1956,990,40,Monocrystalline,47.3,47.8,9.67,10.07,1200,Anodized Aluminum
+Waaree,BiN-08,565,600,71.65,89.69,44.65,1.3,2278,1134,33,Monocrystalline,51.9,53.3,13.75,14.17,500,Anodized Aluminium Alloy
+Yingli,YGE245 Series (YL230~245P-29b),230,245,42.1,64.96,38.98,1.57,1650,990,40,Multicrystalline,37.0,37.8,8.4,8.63,1100,Anodized Aluminum
+Yingli,YL210~235P-29b,210,235,43.65,64.96,38.98,1.97,1650,990,50,Multicrystalline,36.0,37.0,7.95,8.54,1200,Anodized Aluminum
+Yingli,YL215~230 Pb-2,215,230,43.65,64.96,38.98,1.97,1650,990,50,Multicrystalline,36.0,37.0,8.1,8.4,1200,Anodized Aluminum
+Yingli,YL235~245PT-29b,235,245,42.99,64.96,38.98,1.97,1650,990,50,Multicrystalline,37.0,37.8,8.54,8.63,None,None
